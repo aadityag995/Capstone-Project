@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusFind | Lost & Found</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">🎒 Campus<span>Find</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="browse.html">Browse Items</a>
+      <a href="how-it-works.html">How It Works</a>
+      <a class="nav-button" href="#report">Report an Item</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">A little help goes a long way</p>
+      <h1>Lost something?<br><span>Let’s find it.</span></h1>
+      <p>Help campus belongings find their way back to their owners.</p>
+      <a class="button" href="browse.html">Browse the board →</a>
+    </section>
+
+    <section class="content-layout">
+      <section id="report" class="panel">
+        <p class="eyebrow">HELP YOUR COMMUNITY</p>
+        <h2>Report an item</h2>
+        <p class="intro">Share a few details about something you lost or found.</p>
+
+        <form id="item-form">
+          <label for="type">I have:</label>
+          <select id="type" name="type" required>
+            <option value="Found">Found an item</option>
+            <option value="Lost">Lost an item</option>
+          </select>
+
+          <label for="name">Item name:</label>
+          <input id="name" name="name" type="text" placeholder="For example, blue water bottle" required>
+
+          <label for="category">Category:</label>
+          <select id="category" name="category" required>
+            <option value="">Choose a category</option>
+            <option>Electronics</option>
+            <option>Accessories</option>
+            <option>Books & stationery</option>
+            <option>Clothing</option>
+            <option>Other</option>
+          </select>
+
+          <label for="date">Date:</label>
+          <input id="date" name="date" type="date" required>
+
+          <label for="location">Where on campus?</label>
+          <input id="location" name="location" type="text" placeholder="For example, library" required>
+
+          <label for="university">University:</label>
+          <select id="university" name="university" required>
+            <option value="">Choose a university</option>
+            <option>Delhi University</option>
+            <option>KR Mangalam University</option>
+            <option>Indian Institute of Technology,Bombay</option>
+            <option>University of Mumbai</option>
+            <option>Christ University</option>
+            <option>Other university</option>
+          </select>
+
+          <label for="campus">Campus:</label>
+          <input id="campus" name="campus" type="text" placeholder="For example, North Campus" required>
+
+          <label for="contact">Contact (optional):</label>
+          <input id="contact" name="contact" type="text" placeholder="Email address or contact details">
+
+          <button class="button" type="submit">Post to the board</button>
+        </form>
+      </section>
+
+      <aside class="info-card">
+        <span class="info-icon">💡</span>
+        <h2>Every item has a story</h2>
+        <p>A quick post can help someone find something important to them. Include the place and date to make your post easier to match.</p>
+        <a href="how-it-works.html">Learn how it works →</a>
+      </aside>
+    </section>
+  </main>
+
+  <footer><p>CampusFind — A little kindness can bring things back together.</p></footer>
+</body>
+</html>
